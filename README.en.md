@@ -4,25 +4,25 @@
 
 **SciNexus (科研枢纽)** is an independent community open-source **Research Agent Workspace** for Windows 11 x64 built around *connecting models, tools, and research* — *making AI research agents accessible to every researcher!*
 
-This plugin (`v0.2.0`) is an **unofficial community Agent plugin** for [Magpie](https://usemagpie.ai). It adds **`SciNexus · 科研枢纽`** to Magpie's **Agents** page and syncs your authorized model catalog and default model into **SciNexus `v0.4.0`** (also compatible with `OpenScience Enhanced 0.3.0+`). **Magpie is optional**: SciNexus runs standalone with your own API keys or local models.
+This plugin (`v0.2.1`) is an **unofficial community Agent plugin** for [Magpie](https://usemagpie.ai). It adds **`SciNexus · 科研枢纽`** to Magpie's **Agents** page and syncs your authorized model catalog and default model into **SciNexus `v0.4.1`** (minimum compatible **SciNexus `0.4.0`**; legacy `OpenScience Enhanced 0.3.0+` shares the same internal IDs). **Magpie is optional**: SciNexus runs standalone with your own API keys or local models.
 
-> **Unofficial & Unsigned Notice**: This plugin is not reviewed by Magpie and is not curated in `magpie-community/plugins`. The Windows installer `SciNexus-0.4.0-Windows-x64.exe` is **unsigned**, so Windows SmartScreen may show an unknown publisher warning; verify the source is `Lenin19171107/scinexus-desktop` before running. Automated checks cover synthetic unit tests and isolated Magpie `0.1.7582` CLI checks; full live desktop GUI and paid-model end-to-end verification are not claimed.
+> **Unofficial & Unsigned Notice**: This plugin is not reviewed by Magpie and is not curated in `magpie-community/plugins`. The Windows installer `SciNexus-0.4.1-Windows-x64.exe` is **unsigned**, so Windows SmartScreen may show an unknown publisher warning; verify the source is `Lenin19171107/scinexus-desktop` before running. Automated checks cover synthetic unit tests and isolated Magpie `0.1.7582` CLI checks; full live desktop GUI and paid-model end-to-end verification are not claimed.
 
 ## 1. Install the Companion Desktop App (SciNexus)
 
-- **Main Repository**: [Lenin19171107/scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop) (`v0.4.0`)
-- **Windows 11 x64 Installer**: [SciNexus-0.4.0-Windows-x64.exe](https://github.com/Lenin19171107/scinexus-desktop/releases/download/v0.4.0/SciNexus-0.4.0-Windows-x64.exe) (unsigned)
+- **Main Repository**: [Lenin19171107/scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop) (`v0.4.1`, minimum compatible `0.4.0`)
+- **Windows 11 x64 Installer**: [SciNexus-0.4.1-Windows-x64.exe](https://github.com/Lenin19171107/scinexus-desktop/releases/download/v0.4.1/SciNexus-0.4.1-Windows-x64.exe) (unsigned)
 - Launch SciNexus once with its default profile to initialize the config directory. If Magpie does not detect it right away, install and launch SciNexus first, then refresh Magpie's **Agents** page.
 
-## 2. Install This Plugin (`v0.2.0`)
+## 2. Install & Update This Plugin (`v0.2.1`)
 
-> **Turn off and remove legacy `0.1.0` first**: If you previously installed the `0.1.0` `OpenScience-增强版` plugin or a local dev folder, **switch it off on Magpie's Agents page to disconnect, then remove it on the Plugins page before adding `v0.2.0`**. Both share the same Agent ID and config file; running both causes write conflicts and credential mismatches.
-
+- **What Changed in `v0.2.1`**: Updates **only the Starways Twilight Blue icon** (twilight indigo sky, moon-white navigation star, and three curved trails). It preserves the legacy ID, protocol, and existing connections.
+- **Updating Existing Installs**: If you already have `0.2.0` installed, update directly **without uninstalling first and without batch-updating other plugins**. Only if you previously installed the legacy `0.1.0` (`OpenScience-增强版`) plugin or a local dev folder should you switch it off on Magpie's **Agents** page and remove it on **Plugins** first to avoid dual-plugin write conflicts.
 - **Magpie Share Entry (opens details in Magpie)**: [usemagpie.ai/p/github/Lenin19171107/magpie-agent-scinexus](https://usemagpie.ai/p/github/Lenin19171107/magpie-agent-scinexus)
 - **Install from GitHub (Recommended)**:
   - Magpie CLI: `magpie plugin add github:Lenin19171107/magpie-agent-scinexus`
   - Magpie Desktop: Open **Plugins → Add a plugin** and enter `github:Lenin19171107/magpie-agent-scinexus`, or look under **Plugins → Discover → Unofficial, on GitHub** when tagged `magpie-plugin` (auto-indexed from GitHub; **not** officially reviewed or endorsed by Magpie).
-- **Release Archive / Local Folder Install**: Download `magpie-agent-scinexus-0.2.0.zip` from [Releases](https://github.com/Lenin19171107/magpie-agent-scinexus/releases), extract it to a local folder containing `package.json` (e.g., `D:\Plugins\magpie-agent-scinexus`, keep the folder in place), and run:
+- **Release Archive / Local Folder Install**: Download [magpie-agent-scinexus-0.2.1.zip](https://github.com/Lenin19171107/magpie-agent-scinexus/releases/download/v0.2.1/magpie-agent-scinexus-0.2.1.zip) (or visit [Releases](https://github.com/Lenin19171107/magpie-agent-scinexus/releases)), extract it to a local folder containing `package.json` (e.g., `D:\Plugins\magpie-agent-scinexus`, keep the folder in place), and run:
   ```powershell
   magpie plugin add "D:\Plugins\magpie-agent-scinexus"
   ```

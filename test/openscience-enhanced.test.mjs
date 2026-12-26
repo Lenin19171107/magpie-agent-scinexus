@@ -80,7 +80,7 @@ function deepFreeze(value) {
 
 test("publishes SciNexus metadata with bilingual summaries, GitHub links, and no dependencies", () => {
   assert.equal(pkg.name, "magpie-agent-scinexus")
-  assert.equal(pkg.version, "0.2.0")
+  assert.equal(pkg.version, "0.2.1")
   assert.match(pkg.description, /SciNexus/)
   assert.equal(pkg.license, "Apache-2.0")
   assert.equal(pkg.type, "module")

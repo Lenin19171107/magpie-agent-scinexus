@@ -4,8 +4,9 @@
 
 | 版本 / Version | 状态 / Status | 说明 / Notes |
 | --- | --- | --- |
-| `0.2.0` | 当前正式版 / Current (`2026-12-26`) | 适配 SciNexus `v0.4.0`（兼容 `0.4.0-rc.1` 与 `0.3.0+`） |
-| `0.2.0-rc.1` / `0.1.0` | 历史预览 / Legacy | 请先在喜鹊关闭并移除旧版后再装 `0.2.0`，勿并存 |
+| `0.2.1` | 当前正式版 / Current (`2026-12-26`) | 仅更新星航·暮蓝图标；适配 SciNexus `v0.4.1`（兼容最低 `0.4.0`） / Icon update only; for SciNexus `v0.4.1` (min `0.4.0`) |
+| `0.2.0` | 上一正式版 / Previous | 沿用旧 ID 与连接，可直接更新至 `0.2.1` 无需先卸载 / Update directly to `0.2.1` without uninstalling first |
+| `0.2.0-rc.1` / `0.1.0` | 历史预览 / Legacy | 早期 `0.1.0` 仍须先关闭并移除后再升级，勿并存 / Disable & remove legacy `0.1.0` first |
 
 ## 数据边界与个人信息保护 / Data & Privacy Boundaries
 
