@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Validate manifest and entry syntax
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+            if (!pkg.magpie || typeof pkg.magpie.agent !== "string" || !pkg.magpie.agent.trim()) {
+              throw new Error("Missing magpie.agent in package.json");
+            }
+            if (!fs.existsSync(pkg.magpie.agent)) {
+              throw new Error("Missing plugin entry: " + pkg.magpie.agent);
+            }
+          '
+          node --check "$(node -p 'JSON.parse(require("node:fs").readFileSync("package.json","utf8")).magpie.agent')"
+      - name: Run plugin tests
+        run: npm test
