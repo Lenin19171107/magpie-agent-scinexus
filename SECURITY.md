@@ -4,13 +4,14 @@
 
 | 版本 / Version | 状态 / Status | 说明 / Notes |
 | --- | --- | --- |
-| `0.2.1` | 当前正式版 / Current (`2026-12-26`) | 仅更新星航·暮蓝图标；适配 SciNexus `v0.4.1`（兼容最低 `0.4.0`） / Icon update only; for SciNexus `v0.4.1` (min `0.4.0`) |
-| `0.2.0` | 上一正式版 / Previous | 沿用旧 ID 与连接，可直接更新至 `0.2.1` 无需先卸载 / Update directly to `0.2.1` without uninstalling first |
+| `0.2.2` | 当前待发布 / Current (`2026-12-29`) | 新增 `protocol: "responses"` 声明（需配套桌面端与网关支持）；兼容 SciNexus `v0.4.1` / min `0.4.0` / Adds `protocol: "responses"` declaration (requires desktop & gateway support); compatible with SciNexus `v0.4.1` (min `0.4.0`) |
+| `0.2.1` | 上一正式版 / Previous (`2026-12-26`) | 仅更新星航·暮蓝图标；可直接更新至 `0.2.2` 无需先卸载 / Icon update only; update directly to `0.2.2` without uninstalling first |
+| `0.2.0` | 历史正式版 / Older release | 沿用旧 ID 与连接，可直接更新至 `0.2.2` 无需先卸载 / Update directly to `0.2.2` without uninstalling first |
 | `0.2.0-rc.1` / `0.1.0` | 历史预览 / Legacy | 早期 `0.1.0` 仍须先关闭并移除后再升级，勿并存 / Disable & remove legacy `0.1.0` first |
 
 ## 数据边界与个人信息保护 / Data & Privacy Boundaries
 
-- 本插件仅在喜鹊 **Agent** 页激活期间向 `~/.config/openscience-enhanced/magpie.json` 写入 `version`、`baseUrl`、`apiKey`、`defaultModel`、`models` 与可选 `effort`。
+- 本插件仅在喜鹊 **Agent** 页激活期间向 `~/.config/openscience-enhanced/magpie.json` 写入 `version`、`protocol`（固定为 `"responses"`）、`baseUrl`、`apiKey`、`defaultModel`、`models` 与可选 `effort`。
 - **只接受本机回环地址**：`connect()` 严格拒绝非 `127.0.0.1`、`localhost`、`[::1]` 的网关地址及含空白/控制字符的凭据，并净化模型能力字段与原型污染键。
 - **零遥测与隔离**：插件不读取对话记录、用户项目文件或其他凭据，不发起外部网络请求或统计上报；SciNexus 主程序在使用 `--user-data-dir` 隔离启动时也不会读取默认 `magpie.json`。
 

@@ -260,7 +260,7 @@ export function connect(input = {}) {
   if (!apiKey) throw new Error("Magpie gateway key is missing or invalid");
   const models = cleanModels(own(source, "models"));
   const effort = selectedEffort(source, models);
-  const result = { version: 1, baseUrl, apiKey, models };
+  const result = { version: 1, protocol: "responses", baseUrl, apiKey, models };
   if (effort) result.effort = effort;
   return result;
 }

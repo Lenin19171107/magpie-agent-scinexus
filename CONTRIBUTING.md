@@ -1,6 +1,6 @@
 # 参与贡献 / Contributing
 
-感谢参与 **SciNexus · 科研枢纽** 喜鹊 Agent 插件（`Lenin19171107/magpie-agent-scinexus`，当前版本 `v0.2.1`）。本仓库仅维护喜鹊插件入口、清单、测试与双语文档；**SciNexus 主程序（安装器、工作区、模型页、协作、科研记录）的问题与 PR 请前往 [scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop)**。
+感谢参与 **SciNexus · 科研枢纽** 喜鹊 Agent 插件（`Lenin19171107/magpie-agent-scinexus`，当前版本 `v0.2.2`）。本仓库仅维护喜鹊插件入口、清单、测试与双语文档；**SciNexus 主程序（安装器、工作区、模型页、协作、科研记录）的问题与 PR 请前往 [scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop)**。
 
 ## 开发与适配原则
 
@@ -22,4 +22,4 @@ node --test
 
 ---
 
-This repository maintains only the Magpie Agent plugin (`v0.2.1`). Direct desktop-app issues and PRs to [scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop). Keep the entry dependency-free for Magpie's `moejs` sandbox, preserve `openscience-enhanced` / `magpie.json` compatibility and gateway-side effort caveats, keep Chinese and English docs aligned, redact all keys/personal paths/research data, and run `node --check` + `node --test` locally with synthetic inputs only.
+This repository maintains only the Magpie Agent plugin (`v0.2.2`). Direct desktop-app issues and PRs to [scinexus-desktop](https://github.com/Lenin19171107/scinexus-desktop). Keep the entry dependency-free for Magpie's `moejs` sandbox, preserve `openscience-enhanced` / `magpie.json` compatibility and gateway-side effort caveats, keep Chinese and English docs aligned, redact all keys/personal paths/research data, and run `node --check` + `node --test` locally with synthetic inputs only.

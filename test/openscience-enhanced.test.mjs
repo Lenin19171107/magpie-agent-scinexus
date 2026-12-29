@@ -80,7 +80,7 @@ function deepFreeze(value) {
 
 test("publishes SciNexus metadata with bilingual summaries, GitHub links, and no dependencies", () => {
   assert.equal(pkg.name, "magpie-agent-scinexus")
-  assert.equal(pkg.version, "0.2.1")
+  assert.equal(pkg.version, "0.2.2")
   assert.match(pkg.description, /SciNexus/)
   assert.equal(pkg.license, "Apache-2.0")
   assert.equal(pkg.type, "module")
@@ -209,10 +209,11 @@ test("connect emits the version 1 loopback contract and strips untrusted model f
     version: 1,
     baseUrl: gateway.v1,
     apiKey: gateway.key,
+    protocol: "responses",
     models: expectedModels,
     effort: "high",
   })
-  assert.deepEqual(Object.keys(result).sort(), ["apiKey", "baseUrl", "effort", "models", "version"])
+  assert.deepEqual(Object.keys(result).sort(), ["apiKey", "baseUrl", "effort", "models", "protocol", "version"])
   assert.equal(Object.hasOwn(result, "defaultModel"), false)
 })
 

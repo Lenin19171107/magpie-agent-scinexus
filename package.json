@@ -1,6 +1,6 @@
 {
   "name": "magpie-agent-scinexus",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Unofficial Magpie Agent plugin for SciNexus, the research agent workspace.",
   "type": "module",
   "files": [
